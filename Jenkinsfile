@@ -1,11 +1,12 @@
 
- pipeline {
+pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'your-dockerhub-username/jenkins-demo'
+        DOCKER_IMAGE = 'pratikshamudagl/e1'
         DOCKER_CREDENTIALS = 'dockerfile_credentials'
     }
+
 
     stages {
 
